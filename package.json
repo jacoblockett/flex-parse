@@ -1,12 +1,14 @@
 {
 	"name": "flex-parse",
-	"version": "0.4.0",
+	"version": "1.0.0",
 	"description": "A flexible document/ml parser, allowing non-standard practices and preferring a greedy 'preserve all' approach",
 	"main": "dist/index.cjs",
 	"module": "dist/index.mjs",
 	"exports": {
-		"require": "./dist/index.cjs",
-		"import": "./dist/dist/index.mjs"
+		".": {
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.cjs"
+		}
 	},
 	"type": "module",
 	"repository": {
@@ -33,6 +35,7 @@
 	"license": "MIT",
 	"files": [
 		"dist/",
+		"docs/",
 		"LICENSE",
 		"README.md"
 	],
@@ -45,6 +48,6 @@
 		"zod": "^3.25.76"
 	},
 	"dependencies": {
-		"virty": "^0.3.1"
+		"virty": "^0.4.0"
 	}
 }

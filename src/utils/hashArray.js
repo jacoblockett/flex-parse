@@ -1,5 +1,5 @@
 export default function hashArray(arr, toLowerCase) {
-	const hash = {}
+	const hash = Object.create(null)
 
 	for (const item of arr) {
 		if (toLowerCase) {

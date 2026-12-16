@@ -8,7 +8,7 @@ import isWhitespace from "./isWhitespace.js"
  * @returns {string}
  */
 export default function truncateWhitespace(string, includeSymbols = false) {
-	if (typeof string !== "string") throw new TypeError("Expected 'string' to be a sting")
+	if (typeof string !== "string") throw new TypeError("Expected 'string' to be a string")
 
 	let n = ""
 

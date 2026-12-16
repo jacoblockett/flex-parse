@@ -53,6 +53,25 @@ const LARGER_THAN = "\u2AAB"
 const IDEOGRAPHIC_TELEGRAPH_LINE_FEED_SEPARATOR_SYMBOL = "\u3037"
 
 /**
+ * Checks if the given character is ASCII markup syntax whitespace
+ * (tab, line feed, vertical tab, form feed, carriage return, or space).
+ * Keeps Unicode formatting/zero-width characters like ZWJ or NBSP intact in markup.
+ *
+ * @param {unknown} char The character to evaluate
+ * @returns {boolean}
+ */
+export function isSyntaxWhitespace(char) {
+	return (
+		char === SPACE ||
+		char === CHARACTER_TABULATION ||
+		char === LINE_FEED ||
+		char === CARRIAGE_RETURN ||
+		char === FORM_FEED ||
+		char === LINE_TABULATION
+	)
+}
+
+/**
  * Checks if the given character is a whitespace character. This function considers whitespace to be any character
  * outlined on https://en.wikipedia.org/wiki/Whitespace_character.
  *
